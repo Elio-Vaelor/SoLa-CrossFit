@@ -1,0 +1,6 @@
+{
+  "name": "SoLa CrossFit",
+  "description": "South Lamar's home for functional fitness, coach-led CrossFit classes, On-Ramp foundations, and Olympic lifting in Austin, TX.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
